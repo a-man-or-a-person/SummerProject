@@ -1,5 +1,7 @@
 # URL Shortener Service
 
+[Документация на русском](README.ru.md)
+
 ## Project Overview
 A URL Shortener service that converts long URLs into short, manageable links. Built using FastAPI, Redis, and SQLAlchemy, this service enables efficient storing and retrieval of shortened URLs.
 
